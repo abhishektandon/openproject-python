@@ -1,0 +1,31 @@
+=== GPU Info ===
+Running on node: cn12-dgx
+Job started at: Saturday 11 April 2026 10:46:45 PM IST
+---------------------------
+Dataset:  casia-v1
+Pairs: 113035 (genuine=13035, impostor=100000)
+TAR @ FAR=1.00e-01: 73.03414%  (std=0.00000)
+Accuracy: 94.42651% (std=0.00000%)
+
+Dataset:  iitd
+Pairs: 106106 (genuine=6106, impostor=100000)
+TAR @ FAR=1.00e-01: 74.46774%  (std=0.00000)
+Accuracy: 96.98603% (std=0.00000%)
+
+Dataset:  polyu
+Pairs: 173340 (genuine=73340, impostor=100000)
+TAR @ FAR=1.00e-01: 73.77966%  (std=0.00000)
+Accuracy: 83.38525% (std=0.00000%)
+
+Dataset:  tonji
+Pairs: 214000 (genuine=114000, impostor=100000)
+TAR @ FAR=1.00e-01: 100.00000%  (std=0.00000)
+Accuracy: 100.00000% (std=0.00000%)
+
+Dataset:  xjtu-up
+Pairs: 408260 (genuine=308260, impostor=100000)
+TAR @ FAR=1.00e-01: 21.71089%  (std=0.00000)
+Accuracy: 75.50630% (std=0.00000%)
+
+---------------------------
+Job finished at: Saturday 11 April 2026 11:03:39 PM IST

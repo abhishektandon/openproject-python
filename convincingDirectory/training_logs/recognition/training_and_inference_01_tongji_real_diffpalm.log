@@ -1,0 +1,468 @@
+=== GPU Info ===
+Sat Apr 11 23:07:33 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.86.15              Driver Version: 570.86.15      CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    Off |   00000000:C1:00.0 Off |                    0 |
+| N/A   34C    P0             81W /  350W |       1MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Running on node: cn46-l40.prajna.iitb.ac.in
+Job started at: Sat Apr 11 23:07:34 IST 2026
+---------------------------
+Training: 2026-04-11 23:09:30,098-rank_id: 0
+Training: 2026-04-11 23:09:35,748-: margin_list              [1.0, 0.5, 0.0]
+Training: 2026-04-11 23:09:35,748-: network                  r18
+Training: 2026-04-11 23:09:35,748-: resume                   False
+Training: 2026-04-11 23:09:35,748-: save_all_states          False
+Training: 2026-04-11 23:09:35,749-: output                   work_dirs/01_palmprint_real_diffpalm_600
+Training: 2026-04-11 23:09:35,749-: embedding_size           512
+Training: 2026-04-11 23:09:35,749-: sample_rate              1.0
+Training: 2026-04-11 23:09:35,749-: interclass_filtering_threshold0
+Training: 2026-04-11 23:09:35,749-: fp16                     True
+Training: 2026-04-11 23:09:35,749-: batch_size               128
+Training: 2026-04-11 23:09:35,749-: optimizer                sgd
+Training: 2026-04-11 23:09:35,749-: lr                       0.01
+Training: 2026-04-11 23:09:35,749-: momentum                 0.9
+Training: 2026-04-11 23:09:35,749-: weight_decay             0.0005
+Training: 2026-04-11 23:09:35,749-: verbose                  2000
+Training: 2026-04-11 23:09:35,749-: frequent                 10
+Training: 2026-04-11 23:09:35,749-: dali                     False
+Training: 2026-04-11 23:09:35,749-: dali_aug                 False
+Training: 2026-04-11 23:09:35,749-: gradient_acc             1
+Training: 2026-04-11 23:09:35,749-: seed                     2048
+Training: 2026-04-11 23:09:35,749-: num_workers              2
+Training: 2026-04-11 23:09:35,749-: wandb_key                XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+Training: 2026-04-11 23:09:35,749-: suffix_run_name          None
+Training: 2026-04-11 23:09:35,749-: using_wandb              False
+Training: 2026-04-11 23:09:35,749-: wandb_entity             entity
+Training: 2026-04-11 23:09:35,749-: wandb_project            project
+Training: 2026-04-11 23:09:35,749-: wandb_log_all            True
+Training: 2026-04-11 23:09:35,749-: save_artifacts           False
+Training: 2026-04-11 23:09:35,749-: wandb_resume             False
+Training: 2026-04-11 23:09:35,749-: rec                      /home/ajitvr/zahir.khan/abhishek/datasets/palmprint_eval/tonji_diffpalm_112x112
+Training: 2026-04-11 23:09:35,749-: num_classes              1200
+Training: 2026-04-11 23:09:35,749-: num_image                24000
+Training: 2026-04-11 23:09:35,749-: num_epoch                20
+Training: 2026-04-11 23:09:35,749-: warmup_epoch             0
+Training: 2026-04-11 23:09:35,749-: total_batch_size         128
+Training: 2026-04-11 23:09:35,749-: warmup_step              0
+Training: 2026-04-11 23:09:35,749-: total_step               3740
+/home/ajitvr/zahir.khan/miniconda3/envs/recognition/lib/python3.8/site-packages/torch/utils/_contextlib.py:125: UserWarning: Decorating classes is deprecated and will be disabled in future versions. You should only decorate functions or methods. To preserve the current behavior of class decoration, you can directly decorate the `__init__` method and nothing else.
+  warnings.warn("Decorating classes is deprecated and will be disabled in "
+/home/ajitvr/zahir.khan/miniconda3/envs/recognition/lib/python3.8/site-packages/torch/nn/parallel/distributed.py:2214: UserWarning: You passed find_unused_parameters=true to DistributedDataParallel, `_set_static_graph` will detect unused parameters automatically, so you do not need to set find_unused_parameters=true, just be sure these unused parameters will not change during training loop while calling `_set_static_graph`.
+  warnings.warn(
+Training: 2026-04-11 23:10:18,287-Speed 600.09 samples/sec   Loss 41.5573   LearningRate 0.009947   Epoch: 0   Global Step: 20   Fp16 Grad Scale: 16384   Required: 2 hours
+Training: 2026-04-11 23:10:21,428-Speed 407.85 samples/sec   Loss 38.5246   LearningRate 0.009920   Epoch: 0   Global Step: 30   Fp16 Grad Scale: 16384   Required: 1 hours
+Training: 2026-04-11 23:10:33,711-Speed 104.92 samples/sec   Loss 35.0598   LearningRate 0.009893   Epoch: 0   Global Step: 40   Fp16 Grad Scale: 8192   Required: 1 hours
+Training: 2026-04-11 23:10:34,331-Speed 2096.10 samples/sec   Loss 30.5340   LearningRate 0.009866   Epoch: 0   Global Step: 50   Fp16 Grad Scale: 8192   Required: 1 hours
+Training: 2026-04-11 23:10:37,528-Speed 400.43 samples/sec   Loss 24.7212   LearningRate 0.009840   Epoch: 0   Global Step: 60   Fp16 Grad Scale: 8192   Required: 1 hours
+Training: 2026-04-11 23:10:41,076-Speed 360.82 samples/sec   Loss 20.9160   LearningRate 0.009813   Epoch: 0   Global Step: 70   Fp16 Grad Scale: 8192   Required: 1 hours
+Training: 2026-04-11 23:10:44,130-Speed 419.37 samples/sec   Loss 16.4687   LearningRate 0.009786   Epoch: 0   Global Step: 80   Fp16 Grad Scale: 8192   Required: 1 hours
+Training: 2026-04-11 23:10:52,133-Speed 160.90 samples/sec   Loss 13.5368   LearningRate 0.009759   Epoch: 0   Global Step: 90   Fp16 Grad Scale: 8192   Required: 1 hours
+Training: 2026-04-11 23:10:52,756-Speed 2057.49 samples/sec   Loss 10.9675   LearningRate 0.009733   Epoch: 0   Global Step: 100   Fp16 Grad Scale: 8192   Required: 1 hours
+Training: 2026-04-11 23:10:55,196-Speed 524.70 samples/sec   Loss 8.9291   LearningRate 0.009706   Epoch: 0   Global Step: 110   Fp16 Grad Scale: 8192   Required: 1 hours
+Training: 2026-04-11 23:11:03,044-Speed 165.49 samples/sec   Loss 7.6747   LearningRate 0.009679   Epoch: 0   Global Step: 120   Fp16 Grad Scale: 8192   Required: 1 hours
+Training: 2026-04-11 23:11:04,659-Speed 838.02 samples/sec   Loss 6.0784   LearningRate 0.009652   Epoch: 0   Global Step: 130   Fp16 Grad Scale: 8192   Required: 1 hours
+Training: 2026-04-11 23:11:09,217-Speed 285.18 samples/sec   Loss 5.3474   LearningRate 0.009626   Epoch: 0   Global Step: 140   Fp16 Grad Scale: 16384   Required: 1 hours
+Training: 2026-04-11 23:11:10,630-Speed 906.06 samples/sec   Loss 4.9448   LearningRate 0.009599   Epoch: 0   Global Step: 150   Fp16 Grad Scale: 16384   Required: 1 hours
+Training: 2026-04-11 23:11:13,359-Speed 469.28 samples/sec   Loss 4.2656   LearningRate 0.009572   Epoch: 0   Global Step: 160   Fp16 Grad Scale: 16384   Required: 1 hours
+Training: 2026-04-11 23:11:20,246-Speed 185.85 samples/sec   Loss 4.1934   LearningRate 0.009545   Epoch: 0   Global Step: 170   Fp16 Grad Scale: 16384   Required: 1 hours
+Training: 2026-04-11 23:11:22,232-Speed 644.81 samples/sec   Loss 3.2582   LearningRate 0.009519   Epoch: 0   Global Step: 180   Fp16 Grad Scale: 16384   Required: 1 hours
+/home/ajitvr/zahir.khan/miniconda3/envs/recognition/lib/python3.8/site-packages/torch/optim/lr_scheduler.py:136: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn("Detected call of `lr_scheduler.step()` before `optimizer.step()`. "
+Training: 2026-04-11 23:11:28,067-Speed 221.27 samples/sec   Loss 2.7553   LearningRate 0.009492   Epoch: 1   Global Step: 190   Fp16 Grad Scale: 16384   Required: 1 hours
+Training: 2026-04-11 23:11:28,689-Speed 2065.88 samples/sec   Loss 1.8394   LearningRate 0.009465   Epoch: 1   Global Step: 200   Fp16 Grad Scale: 16384   Required: 1 hours
+Training: 2026-04-11 23:11:30,229-Speed 835.32 samples/sec   Loss 1.9791   LearningRate 0.009439   Epoch: 1   Global Step: 210   Fp16 Grad Scale: 16384   Required: 1 hours
+Training: 2026-04-11 23:11:31,723-Speed 856.85 samples/sec   Loss 1.7028   LearningRate 0.009412   Epoch: 1   Global Step: 220   Fp16 Grad Scale: 16384   Required: 1 hours
+Training: 2026-04-11 23:11:33,213-Speed 859.72 samples/sec   Loss 1.5679   LearningRate 0.009385   Epoch: 1   Global Step: 230   Fp16 Grad Scale: 16384   Required: 0 hours
+Training: 2026-04-11 23:11:34,746-Speed 835.23 samples/sec   Loss 1.4941   LearningRate 0.009358   Epoch: 1   Global Step: 240   Fp16 Grad Scale: 32768   Required: 0 hours
+Training: 2026-04-11 23:11:36,000-Speed 1020.80 samples/sec   Loss 1.4436   LearningRate 0.009332   Epoch: 1   Global Step: 250   Fp16 Grad Scale: 32768   Required: 0 hours
+Training: 2026-04-11 23:11:37,389-Speed 921.95 samples/sec   Loss 1.4529   LearningRate 0.009305   Epoch: 1   Global Step: 260   Fp16 Grad Scale: 32768   Required: 0 hours
+Training: 2026-04-11 23:11:38,837-Speed 884.21 samples/sec   Loss 1.2523   LearningRate 0.009278   Epoch: 1   Global Step: 270   Fp16 Grad Scale: 32768   Required: 0 hours
+Training: 2026-04-11 23:11:40,484-Speed 777.28 samples/sec   Loss 1.3833   LearningRate 0.009251   Epoch: 1   Global Step: 280   Fp16 Grad Scale: 32768   Required: 0 hours
+Training: 2026-04-11 23:11:41,895-Speed 907.89 samples/sec   Loss 1.2620   LearningRate 0.009225   Epoch: 1   Global Step: 290   Fp16 Grad Scale: 32768   Required: 0 hours
+Training: 2026-04-11 23:11:43,240-Speed 951.95 samples/sec   Loss 1.1179   LearningRate 0.009198   Epoch: 1   Global Step: 300   Fp16 Grad Scale: 32768   Required: 0 hours
+Training: 2026-04-11 23:11:44,799-Speed 821.07 samples/sec   Loss 0.9054   LearningRate 0.009171   Epoch: 1   Global Step: 310   Fp16 Grad Scale: 32768   Required: 0 hours
+Training: 2026-04-11 23:11:46,036-Speed 1035.47 samples/sec   Loss 1.0500   LearningRate 0.009144   Epoch: 1   Global Step: 320   Fp16 Grad Scale: 32768   Required: 0 hours
+Training: 2026-04-11 23:11:47,573-Speed 832.63 samples/sec   Loss 0.9343   LearningRate 0.009118   Epoch: 1   Global Step: 330   Fp16 Grad Scale: 32768   Required: 0 hours
+Training: 2026-04-11 23:11:49,068-Speed 856.83 samples/sec   Loss 1.0524   LearningRate 0.009091   Epoch: 1   Global Step: 340   Fp16 Grad Scale: 65536   Required: 0 hours
+Training: 2026-04-11 23:11:50,921-Speed 690.92 samples/sec   Loss 0.8431   LearningRate 0.009064   Epoch: 1   Global Step: 350   Fp16 Grad Scale: 65536   Required: 0 hours
+Training: 2026-04-11 23:11:52,482-Speed 820.15 samples/sec   Loss 0.8232   LearningRate 0.009037   Epoch: 1   Global Step: 360   Fp16 Grad Scale: 65536   Required: 0 hours
+Training: 2026-04-11 23:11:54,123-Speed 780.14 samples/sec   Loss 0.7836   LearningRate 0.009011   Epoch: 1   Global Step: 370   Fp16 Grad Scale: 65536   Required: 0 hours
+Training: 2026-04-11 23:11:56,516-Speed 534.96 samples/sec   Loss 0.6651   LearningRate 0.008984   Epoch: 2   Global Step: 380   Fp16 Grad Scale: 65536   Required: 0 hours
+Training: 2026-04-11 23:11:57,189-Speed 1904.94 samples/sec   Loss 0.4772   LearningRate 0.008957   Epoch: 2   Global Step: 390   Fp16 Grad Scale: 65536   Required: 0 hours
+Training: 2026-04-11 23:11:58,131-Speed 1358.91 samples/sec   Loss 0.4329   LearningRate 0.008930   Epoch: 2   Global Step: 400   Fp16 Grad Scale: 65536   Required: 0 hours
+Training: 2026-04-11 23:11:59,129-Speed 1282.64 samples/sec   Loss 0.4132   LearningRate 0.008904   Epoch: 2   Global Step: 410   Fp16 Grad Scale: 65536   Required: 0 hours
+Training: 2026-04-11 23:12:00,149-Speed 1255.65 samples/sec   Loss 0.4986   LearningRate 0.008877   Epoch: 2   Global Step: 420   Fp16 Grad Scale: 65536   Required: 0 hours
+Training: 2026-04-11 23:12:01,094-Speed 1355.71 samples/sec   Loss 0.4578   LearningRate 0.008850   Epoch: 2   Global Step: 430   Fp16 Grad Scale: 65536   Required: 0 hours
+Training: 2026-04-11 23:12:02,047-Speed 1344.05 samples/sec   Loss 0.6441   LearningRate 0.008824   Epoch: 2   Global Step: 440   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:03,040-Speed 1288.67 samples/sec   Loss 0.5048   LearningRate 0.008797   Epoch: 2   Global Step: 450   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:04,054-Speed 1263.31 samples/sec   Loss 0.3507   LearningRate 0.008770   Epoch: 2   Global Step: 460   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:04,935-Speed 1454.17 samples/sec   Loss 0.4291   LearningRate 0.008743   Epoch: 2   Global Step: 470   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:05,811-Speed 1462.15 samples/sec   Loss 0.4016   LearningRate 0.008717   Epoch: 2   Global Step: 480   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:06,740-Speed 1377.42 samples/sec   Loss 0.4227   LearningRate 0.008690   Epoch: 2   Global Step: 490   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:07,666-Speed 1383.97 samples/sec   Loss 0.4513   LearningRate 0.008663   Epoch: 2   Global Step: 500   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:08,672-Speed 1272.04 samples/sec   Loss 0.3204   LearningRate 0.008636   Epoch: 2   Global Step: 510   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:09,572-Speed 1423.86 samples/sec   Loss 0.4913   LearningRate 0.008610   Epoch: 2   Global Step: 520   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:10,714-Speed 1121.09 samples/sec   Loss 0.3565   LearningRate 0.008583   Epoch: 2   Global Step: 530   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:11,745-Speed 1241.63 samples/sec   Loss 0.4896   LearningRate 0.008556   Epoch: 2   Global Step: 540   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:12,792-Speed 1223.15 samples/sec   Loss 0.3819   LearningRate 0.008529   Epoch: 2   Global Step: 550   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:13,598-Speed 1590.21 samples/sec   Loss 0.3724   LearningRate 0.008503   Epoch: 2   Global Step: 560   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:14,574-Speed 1311.57 samples/sec   Loss 0.2617   LearningRate 0.008476   Epoch: 3   Global Step: 570   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:15,191-Speed 2075.30 samples/sec   Loss 0.2422   LearningRate 0.008449   Epoch: 3   Global Step: 580   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:15,814-Speed 2058.49 samples/sec   Loss 0.2843   LearningRate 0.008422   Epoch: 3   Global Step: 590   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:16,447-Speed 2021.92 samples/sec   Loss 0.2632   LearningRate 0.008396   Epoch: 3   Global Step: 600   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:17,070-Speed 2057.06 samples/sec   Loss 0.2254   LearningRate 0.008369   Epoch: 3   Global Step: 610   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:17,691-Speed 2063.11 samples/sec   Loss 0.2297   LearningRate 0.008342   Epoch: 3   Global Step: 620   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:18,302-Speed 2094.86 samples/sec   Loss 0.1708   LearningRate 0.008316   Epoch: 3   Global Step: 630   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:18,916-Speed 2087.17 samples/sec   Loss 0.1833   LearningRate 0.008289   Epoch: 3   Global Step: 640   Fp16 Grad Scale: 131072   Required: 0 hours
+Training: 2026-04-11 23:12:19,530-Speed 2086.18 samples/sec   Loss 0.2540   LearningRate 0.008262   Epoch: 3   Global Step: 650   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:20,144-Speed 2084.57 samples/sec   Loss 0.2039   LearningRate 0.008235   Epoch: 3   Global Step: 660   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:20,761-Speed 2075.07 samples/sec   Loss 0.2533   LearningRate 0.008209   Epoch: 3   Global Step: 670   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:21,378-Speed 2076.71 samples/sec   Loss 0.1890   LearningRate 0.008182   Epoch: 3   Global Step: 680   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:21,998-Speed 2064.66 samples/sec   Loss 0.2013   LearningRate 0.008155   Epoch: 3   Global Step: 690   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:22,615-Speed 2076.51 samples/sec   Loss 0.1552   LearningRate 0.008128   Epoch: 3   Global Step: 700   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:23,229-Speed 2085.46 samples/sec   Loss 0.1869   LearningRate 0.008102   Epoch: 3   Global Step: 710   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:23,847-Speed 2075.58 samples/sec   Loss 0.2368   LearningRate 0.008075   Epoch: 3   Global Step: 720   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:24,464-Speed 2073.74 samples/sec   Loss 0.1710   LearningRate 0.008048   Epoch: 3   Global Step: 730   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:25,078-Speed 2084.91 samples/sec   Loss 0.2401   LearningRate 0.008021   Epoch: 3   Global Step: 740   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:26,087-Speed 1269.92 samples/sec   Loss 0.1653   LearningRate 0.007995   Epoch: 4   Global Step: 750   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:26,702-Speed 2083.07 samples/sec   Loss 0.0915   LearningRate 0.007968   Epoch: 4   Global Step: 760   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:27,316-Speed 2087.14 samples/sec   Loss 0.1239   LearningRate 0.007941   Epoch: 4   Global Step: 770   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:27,929-Speed 2087.53 samples/sec   Loss 0.0725   LearningRate 0.007914   Epoch: 4   Global Step: 780   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:28,541-Speed 2095.64 samples/sec   Loss 0.0972   LearningRate 0.007888   Epoch: 4   Global Step: 790   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:29,153-Speed 2090.41 samples/sec   Loss 0.0838   LearningRate 0.007861   Epoch: 4   Global Step: 800   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:29,768-Speed 2084.15 samples/sec   Loss 0.0915   LearningRate 0.007834   Epoch: 4   Global Step: 810   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:30,382-Speed 2086.02 samples/sec   Loss 0.0475   LearningRate 0.007807   Epoch: 4   Global Step: 820   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:30,997-Speed 2081.86 samples/sec   Loss 0.0624   LearningRate 0.007781   Epoch: 4   Global Step: 830   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:31,615-Speed 2072.80 samples/sec   Loss 0.0850   LearningRate 0.007754   Epoch: 4   Global Step: 840   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:32,232-Speed 2076.29 samples/sec   Loss 0.0904   LearningRate 0.007727   Epoch: 4   Global Step: 850   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:32,848-Speed 2077.71 samples/sec   Loss 0.1166   LearningRate 0.007701   Epoch: 4   Global Step: 860   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:33,471-Speed 2056.30 samples/sec   Loss 0.0743   LearningRate 0.007674   Epoch: 4   Global Step: 870   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:34,096-Speed 2050.81 samples/sec   Loss 0.0813   LearningRate 0.007647   Epoch: 4   Global Step: 880   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:34,725-Speed 2034.41 samples/sec   Loss 0.0721   LearningRate 0.007620   Epoch: 4   Global Step: 890   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:35,350-Speed 2051.04 samples/sec   Loss 0.0946   LearningRate 0.007594   Epoch: 4   Global Step: 900   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:35,972-Speed 2060.59 samples/sec   Loss 0.0751   LearningRate 0.007567   Epoch: 4   Global Step: 910   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:36,596-Speed 2051.30 samples/sec   Loss 0.0681   LearningRate 0.007540   Epoch: 4   Global Step: 920   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:37,216-Speed 2066.97 samples/sec   Loss 0.0879   LearningRate 0.007513   Epoch: 4   Global Step: 930   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:38,302-Speed 1178.89 samples/sec   Loss 0.0511   LearningRate 0.007487   Epoch: 5   Global Step: 940   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:38,951-Speed 1973.48 samples/sec   Loss 0.0229   LearningRate 0.007460   Epoch: 5   Global Step: 950   Fp16 Grad Scale: 262144   Required: 0 hours
+Training: 2026-04-11 23:12:39,619-Speed 1919.07 samples/sec   Loss 0.0317   LearningRate 0.007433   Epoch: 5   Global Step: 960   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:40,251-Speed 2026.50 samples/sec   Loss 0.0273   LearningRate 0.007406   Epoch: 5   Global Step: 970   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:40,919-Speed 1917.51 samples/sec   Loss 0.0465   LearningRate 0.007380   Epoch: 5   Global Step: 980   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:41,544-Speed 2049.49 samples/sec   Loss 0.0365   LearningRate 0.007353   Epoch: 5   Global Step: 990   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:42,169-Speed 2047.43 samples/sec   Loss 0.0264   LearningRate 0.007326   Epoch: 5   Global Step: 1000   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:42,792-Speed 2055.51 samples/sec   Loss 0.0394   LearningRate 0.007299   Epoch: 5   Global Step: 1010   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:43,416-Speed 2052.82 samples/sec   Loss 0.0494   LearningRate 0.007273   Epoch: 5   Global Step: 1020   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:44,041-Speed 2051.83 samples/sec   Loss 0.0248   LearningRate 0.007246   Epoch: 5   Global Step: 1030   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:44,662-Speed 2061.29 samples/sec   Loss 0.0344   LearningRate 0.007219   Epoch: 5   Global Step: 1040   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:45,277-Speed 2083.73 samples/sec   Loss 0.0217   LearningRate 0.007193   Epoch: 5   Global Step: 1050   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:45,892-Speed 2081.44 samples/sec   Loss 0.0228   LearningRate 0.007166   Epoch: 5   Global Step: 1060   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:12:46,507-Speed 2082.61 samples/sec   Loss 0.0384   LearningRate 0.007139   Epoch: 5   Global Step: 1070   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:47,129-Speed 2060.84 samples/sec   Loss 0.0353   LearningRate 0.007112   Epoch: 5   Global Step: 1080   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:47,742-Speed 2089.25 samples/sec   Loss 0.0176   LearningRate 0.007086   Epoch: 5   Global Step: 1090   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:48,368-Speed 2045.04 samples/sec   Loss 0.0317   LearningRate 0.007059   Epoch: 5   Global Step: 1100   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:48,982-Speed 2086.40 samples/sec   Loss 0.0356   LearningRate 0.007032   Epoch: 5   Global Step: 1110   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:49,594-Speed 2093.02 samples/sec   Loss 0.0251   LearningRate 0.007005   Epoch: 5   Global Step: 1120   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:50,579-Speed 1301.25 samples/sec   Loss 0.0333   LearningRate 0.006979   Epoch: 6   Global Step: 1130   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:51,251-Speed 1905.06 samples/sec   Loss 0.0278   LearningRate 0.006952   Epoch: 6   Global Step: 1140   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:51,882-Speed 2030.74 samples/sec   Loss 0.0236   LearningRate 0.006925   Epoch: 6   Global Step: 1150   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:52,616-Speed 1744.36 samples/sec   Loss 0.0177   LearningRate 0.006898   Epoch: 6   Global Step: 1160   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:53,236-Speed 2064.10 samples/sec   Loss 0.0098   LearningRate 0.006872   Epoch: 6   Global Step: 1170   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:12:53,851-Speed 2085.72 samples/sec   Loss 0.0126   LearningRate 0.006845   Epoch: 6   Global Step: 1180   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:12:54,465-Speed 2083.97 samples/sec   Loss 0.0126   LearningRate 0.006818   Epoch: 6   Global Step: 1190   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:12:55,080-Speed 2084.02 samples/sec   Loss 0.0332   LearningRate 0.006791   Epoch: 6   Global Step: 1200   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:55,697-Speed 2073.62 samples/sec   Loss 0.0162   LearningRate 0.006765   Epoch: 6   Global Step: 1210   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:56,313-Speed 2081.04 samples/sec   Loss 0.0068   LearningRate 0.006738   Epoch: 6   Global Step: 1220   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:56,927-Speed 2085.58 samples/sec   Loss 0.0201   LearningRate 0.006711   Epoch: 6   Global Step: 1230   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:57,548-Speed 2062.56 samples/sec   Loss 0.0070   LearningRate 0.006684   Epoch: 6   Global Step: 1240   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:58,166-Speed 2074.24 samples/sec   Loss 0.0121   LearningRate 0.006658   Epoch: 6   Global Step: 1250   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:58,781-Speed 2082.79 samples/sec   Loss 0.0138   LearningRate 0.006631   Epoch: 6   Global Step: 1260   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:12:59,398-Speed 2074.12 samples/sec   Loss 0.0106   LearningRate 0.006604   Epoch: 6   Global Step: 1270   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:00,018-Speed 2066.61 samples/sec   Loss 0.0067   LearningRate 0.006578   Epoch: 6   Global Step: 1280   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:00,636-Speed 2070.12 samples/sec   Loss 0.0138   LearningRate 0.006551   Epoch: 6   Global Step: 1290   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:01,254-Speed 2072.53 samples/sec   Loss 0.0137   LearningRate 0.006524   Epoch: 6   Global Step: 1300   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:02,171-Speed 1396.97 samples/sec   Loss 0.0072   LearningRate 0.006497   Epoch: 7   Global Step: 1310   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:02,906-Speed 1743.50 samples/sec   Loss 0.0038   LearningRate 0.006471   Epoch: 7   Global Step: 1320   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:03,542-Speed 2014.54 samples/sec   Loss 0.0033   LearningRate 0.006444   Epoch: 7   Global Step: 1330   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:04,159-Speed 2075.64 samples/sec   Loss 0.0032   LearningRate 0.006417   Epoch: 7   Global Step: 1340   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:04,772-Speed 2088.98 samples/sec   Loss 0.0029   LearningRate 0.006390   Epoch: 7   Global Step: 1350   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:05,386-Speed 2086.94 samples/sec   Loss 0.0162   LearningRate 0.006364   Epoch: 7   Global Step: 1360   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:05,996-Speed 2099.34 samples/sec   Loss 0.0160   LearningRate 0.006337   Epoch: 7   Global Step: 1370   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:06,629-Speed 2095.77 samples/sec   Loss 0.0078   LearningRate 0.006310   Epoch: 7   Global Step: 1380   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:07,245-Speed 2080.35 samples/sec   Loss 0.0032   LearningRate 0.006283   Epoch: 7   Global Step: 1390   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:07,861-Speed 2079.57 samples/sec   Loss 0.0029   LearningRate 0.006257   Epoch: 7   Global Step: 1400   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:08,477-Speed 2078.84 samples/sec   Loss 0.0095   LearningRate 0.006230   Epoch: 7   Global Step: 1410   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:09,092-Speed 2083.52 samples/sec   Loss 0.0259   LearningRate 0.006203   Epoch: 7   Global Step: 1420   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:09,717-Speed 2047.73 samples/sec   Loss 0.0036   LearningRate 0.006176   Epoch: 7   Global Step: 1430   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:10,341-Speed 2052.31 samples/sec   Loss 0.0037   LearningRate 0.006150   Epoch: 7   Global Step: 1440   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:10,965-Speed 2055.27 samples/sec   Loss 0.0039   LearningRate 0.006123   Epoch: 7   Global Step: 1450   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:11,584-Speed 2067.54 samples/sec   Loss 0.0024   LearningRate 0.006096   Epoch: 7   Global Step: 1460   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:12,203-Speed 2069.02 samples/sec   Loss 0.0013   LearningRate 0.006070   Epoch: 7   Global Step: 1470   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:12,827-Speed 2053.96 samples/sec   Loss 0.0018   LearningRate 0.006043   Epoch: 7   Global Step: 1480   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:13,442-Speed 2084.05 samples/sec   Loss 0.0053   LearningRate 0.006016   Epoch: 7   Global Step: 1490   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:14,421-Speed 1308.14 samples/sec   Loss 0.0080   LearningRate 0.005989   Epoch: 8   Global Step: 1500   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:15,132-Speed 1800.47 samples/sec   Loss 0.0009   LearningRate 0.005963   Epoch: 8   Global Step: 1510   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:15,824-Speed 1851.59 samples/sec   Loss 0.0019   LearningRate 0.005936   Epoch: 8   Global Step: 1520   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:16,529-Speed 1816.62 samples/sec   Loss 0.0053   LearningRate 0.005909   Epoch: 8   Global Step: 1530   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:17,165-Speed 2013.93 samples/sec   Loss 0.0029   LearningRate 0.005882   Epoch: 8   Global Step: 1540   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:17,775-Speed 2097.26 samples/sec   Loss 0.0034   LearningRate 0.005856   Epoch: 8   Global Step: 1550   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:18,386-Speed 2097.26 samples/sec   Loss 0.0022   LearningRate 0.005829   Epoch: 8   Global Step: 1560   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:18,995-Speed 2102.08 samples/sec   Loss 0.0066   LearningRate 0.005802   Epoch: 8   Global Step: 1570   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:19,606-Speed 2099.45 samples/sec   Loss 0.0041   LearningRate 0.005775   Epoch: 8   Global Step: 1580   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:20,216-Speed 2097.35 samples/sec   Loss 0.0017   LearningRate 0.005749   Epoch: 8   Global Step: 1590   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:20,828-Speed 2091.94 samples/sec   Loss 0.0010   LearningRate 0.005722   Epoch: 8   Global Step: 1600   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:21,442-Speed 2085.85 samples/sec   Loss 0.0080   LearningRate 0.005695   Epoch: 8   Global Step: 1610   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:22,059-Speed 2078.79 samples/sec   Loss 0.0013   LearningRate 0.005668   Epoch: 8   Global Step: 1620   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:22,675-Speed 2078.16 samples/sec   Loss 0.0008   LearningRate 0.005642   Epoch: 8   Global Step: 1630   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:23,291-Speed 2077.92 samples/sec   Loss 0.0009   LearningRate 0.005615   Epoch: 8   Global Step: 1640   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:23,909-Speed 2074.66 samples/sec   Loss 0.0069   LearningRate 0.005588   Epoch: 8   Global Step: 1650   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:24,536-Speed 2041.25 samples/sec   Loss 0.0012   LearningRate 0.005561   Epoch: 8   Global Step: 1660   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:25,168-Speed 2028.47 samples/sec   Loss 0.0032   LearningRate 0.005535   Epoch: 8   Global Step: 1670   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:25,787-Speed 2067.52 samples/sec   Loss 0.0006   LearningRate 0.005508   Epoch: 8   Global Step: 1680   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:26,781-Speed 1289.10 samples/sec   Loss 0.0034   LearningRate 0.005481   Epoch: 9   Global Step: 1690   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:27,397-Speed 2079.09 samples/sec   Loss 0.0012   LearningRate 0.005455   Epoch: 9   Global Step: 1700   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:28,017-Speed 2067.16 samples/sec   Loss 0.0082   LearningRate 0.005428   Epoch: 9   Global Step: 1710   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:28,645-Speed 2040.04 samples/sec   Loss 0.0009   LearningRate 0.005401   Epoch: 9   Global Step: 1720   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:29,274-Speed 2035.57 samples/sec   Loss 0.0017   LearningRate 0.005374   Epoch: 9   Global Step: 1730   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:29,901-Speed 2042.86 samples/sec   Loss 0.0006   LearningRate 0.005348   Epoch: 9   Global Step: 1740   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:30,525-Speed 2053.25 samples/sec   Loss 0.0007   LearningRate 0.005321   Epoch: 9   Global Step: 1750   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:31,146-Speed 2064.36 samples/sec   Loss 0.0004   LearningRate 0.005294   Epoch: 9   Global Step: 1760   Fp16 Grad Scale: 524288   Required: 0 hours
+Training: 2026-04-11 23:13:31,770-Speed 2050.20 samples/sec   Loss 0.0006   LearningRate 0.005267   Epoch: 9   Global Step: 1770   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:32,394-Speed 2055.88 samples/sec   Loss 0.0132   LearningRate 0.005241   Epoch: 9   Global Step: 1780   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:33,019-Speed 2047.61 samples/sec   Loss 0.0070   LearningRate 0.005214   Epoch: 9   Global Step: 1790   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:33,647-Speed 2039.45 samples/sec   Loss 0.0004   LearningRate 0.005187   Epoch: 9   Global Step: 1800   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:34,273-Speed 2045.95 samples/sec   Loss 0.0011   LearningRate 0.005160   Epoch: 9   Global Step: 1810   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:34,898-Speed 2049.27 samples/sec   Loss 0.0008   LearningRate 0.005134   Epoch: 9   Global Step: 1820   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:35,524-Speed 2046.43 samples/sec   Loss 0.0007   LearningRate 0.005107   Epoch: 9   Global Step: 1830   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:36,150-Speed 2048.41 samples/sec   Loss 0.0005   LearningRate 0.005080   Epoch: 9   Global Step: 1840   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:36,772-Speed 2059.11 samples/sec   Loss 0.0008   LearningRate 0.005053   Epoch: 9   Global Step: 1850   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:37,416-Speed 1988.59 samples/sec   Loss 0.0005   LearningRate 0.005027   Epoch: 9   Global Step: 1860   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:38,066-Speed 1970.78 samples/sec   Loss 0.0070   LearningRate 0.005000   Epoch: 9   Global Step: 1870   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:39,067-Speed 1279.50 samples/sec   Loss 0.0007   LearningRate 0.004973   Epoch: 10   Global Step: 1880   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:39,692-Speed 2049.22 samples/sec   Loss 0.0125   LearningRate 0.004947   Epoch: 10   Global Step: 1890   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:40,316-Speed 2049.79 samples/sec   Loss 0.0006   LearningRate 0.004920   Epoch: 10   Global Step: 1900   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:40,939-Speed 2057.54 samples/sec   Loss 0.0008   LearningRate 0.004893   Epoch: 10   Global Step: 1910   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:41,589-Speed 1971.20 samples/sec   Loss 0.0005   LearningRate 0.004866   Epoch: 10   Global Step: 1920   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:42,237-Speed 1978.58 samples/sec   Loss 0.0015   LearningRate 0.004840   Epoch: 10   Global Step: 1930   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:42,875-Speed 2007.55 samples/sec   Loss 0.0004   LearningRate 0.004813   Epoch: 10   Global Step: 1940   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:43,533-Speed 1945.96 samples/sec   Loss 0.0004   LearningRate 0.004786   Epoch: 10   Global Step: 1950   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:44,173-Speed 2001.32 samples/sec   Loss 0.0005   LearningRate 0.004759   Epoch: 10   Global Step: 1960   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:44,847-Speed 1899.36 samples/sec   Loss 0.0005   LearningRate 0.004733   Epoch: 10   Global Step: 1970   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:45,478-Speed 2030.60 samples/sec   Loss 0.0006   LearningRate 0.004706   Epoch: 10   Global Step: 1980   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:46,119-Speed 1997.92 samples/sec   Loss 0.0011   LearningRate 0.004679   Epoch: 10   Global Step: 1990   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:46,773-Speed 1959.42 samples/sec   Loss 0.0003   LearningRate 0.004652   Epoch: 10   Global Step: 2000   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:47,409-Speed 2014.37 samples/sec   Loss 0.0004   LearningRate 0.004626   Epoch: 10   Global Step: 2010   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:48,050-Speed 1999.10 samples/sec   Loss 0.0003   LearningRate 0.004599   Epoch: 10   Global Step: 2020   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:48,678-Speed 2040.79 samples/sec   Loss 0.0005   LearningRate 0.004572   Epoch: 10   Global Step: 2030   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:49,300-Speed 2056.57 samples/sec   Loss 0.0004   LearningRate 0.004545   Epoch: 10   Global Step: 2040   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:49,961-Speed 1939.11 samples/sec   Loss 0.0006   LearningRate 0.004519   Epoch: 10   Global Step: 2050   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:50,978-Speed 1259.31 samples/sec   Loss 0.0004   LearningRate 0.004492   Epoch: 11   Global Step: 2060   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:51,600-Speed 2058.45 samples/sec   Loss 0.0003   LearningRate 0.004465   Epoch: 11   Global Step: 2070   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:52,226-Speed 2047.56 samples/sec   Loss 0.0003   LearningRate 0.004439   Epoch: 11   Global Step: 2080   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:52,852-Speed 2047.01 samples/sec   Loss 0.0004   LearningRate 0.004412   Epoch: 11   Global Step: 2090   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:13:53,484-Speed 2027.28 samples/sec   Loss 0.0016   LearningRate 0.004385   Epoch: 11   Global Step: 2100   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:54,113-Speed 2034.34 samples/sec   Loss 0.0003   LearningRate 0.004358   Epoch: 11   Global Step: 2110   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:54,737-Speed 2053.68 samples/sec   Loss 0.0003   LearningRate 0.004332   Epoch: 11   Global Step: 2120   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:55,362-Speed 2049.33 samples/sec   Loss 0.0006   LearningRate 0.004305   Epoch: 11   Global Step: 2130   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:55,983-Speed 2062.35 samples/sec   Loss 0.0006   LearningRate 0.004278   Epoch: 11   Global Step: 2140   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:56,600-Speed 2076.77 samples/sec   Loss 0.0003   LearningRate 0.004251   Epoch: 11   Global Step: 2150   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:57,215-Speed 2083.55 samples/sec   Loss 0.0004   LearningRate 0.004225   Epoch: 11   Global Step: 2160   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:57,836-Speed 2062.93 samples/sec   Loss 0.0004   LearningRate 0.004198   Epoch: 11   Global Step: 2170   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:13:58,460-Speed 2052.45 samples/sec   Loss 0.0125   LearningRate 0.004171   Epoch: 11   Global Step: 2180   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:59,080-Speed 2063.51 samples/sec   Loss 0.0003   LearningRate 0.004144   Epoch: 11   Global Step: 2190   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:13:59,707-Speed 2045.65 samples/sec   Loss 0.0004   LearningRate 0.004118   Epoch: 11   Global Step: 2200   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:14:00,328-Speed 2060.53 samples/sec   Loss 0.0003   LearningRate 0.004091   Epoch: 11   Global Step: 2210   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:14:00,954-Speed 2046.03 samples/sec   Loss 0.0003   LearningRate 0.004064   Epoch: 11   Global Step: 2220   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:14:01,580-Speed 2047.98 samples/sec   Loss 0.0004   LearningRate 0.004037   Epoch: 11   Global Step: 2230   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:14:02,197-Speed 2073.99 samples/sec   Loss 0.0004   LearningRate 0.004011   Epoch: 11   Global Step: 2240   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:14:03,160-Speed 1331.34 samples/sec   Loss 0.0003   LearningRate 0.003984   Epoch: 12   Global Step: 2250   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:14:03,778-Speed 2069.45 samples/sec   Loss 0.0004   LearningRate 0.003957   Epoch: 12   Global Step: 2260   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:14:04,403-Speed 2052.40 samples/sec   Loss 0.0004   LearningRate 0.003930   Epoch: 12   Global Step: 2270   Fp16 Grad Scale: 1048576   Required: 0 hours
+Training: 2026-04-11 23:14:05,030-Speed 2042.32 samples/sec   Loss 0.0004   LearningRate 0.003904   Epoch: 12   Global Step: 2280   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:05,649-Speed 2067.74 samples/sec   Loss 0.0003   LearningRate 0.003877   Epoch: 12   Global Step: 2290   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:06,270-Speed 2062.42 samples/sec   Loss 0.0003   LearningRate 0.003850   Epoch: 12   Global Step: 2300   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:06,887-Speed 2078.67 samples/sec   Loss 0.0003   LearningRate 0.003824   Epoch: 12   Global Step: 2310   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:07,507-Speed 2065.26 samples/sec   Loss 0.0002   LearningRate 0.003797   Epoch: 12   Global Step: 2320   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:08,128-Speed 2061.95 samples/sec   Loss 0.0003   LearningRate 0.003770   Epoch: 12   Global Step: 2330   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:08,751-Speed 2054.70 samples/sec   Loss 0.0003   LearningRate 0.003743   Epoch: 12   Global Step: 2340   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:09,375-Speed 2053.86 samples/sec   Loss 0.0013   LearningRate 0.003717   Epoch: 12   Global Step: 2350   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:10,000-Speed 2049.80 samples/sec   Loss 0.0003   LearningRate 0.003690   Epoch: 12   Global Step: 2360   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:10,622-Speed 2058.12 samples/sec   Loss 0.0013   LearningRate 0.003663   Epoch: 12   Global Step: 2370   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:11,246-Speed 2052.24 samples/sec   Loss 0.0003   LearningRate 0.003636   Epoch: 12   Global Step: 2380   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:11,871-Speed 2050.63 samples/sec   Loss 0.0002   LearningRate 0.003610   Epoch: 12   Global Step: 2390   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:12,493-Speed 2057.63 samples/sec   Loss 0.0003   LearningRate 0.003583   Epoch: 12   Global Step: 2400   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:13,121-Speed 2041.68 samples/sec   Loss 0.0002   LearningRate 0.003556   Epoch: 12   Global Step: 2410   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:13,743-Speed 2059.06 samples/sec   Loss 0.0004   LearningRate 0.003529   Epoch: 12   Global Step: 2420   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:14,357-Speed 2086.68 samples/sec   Loss 0.0003   LearningRate 0.003503   Epoch: 12   Global Step: 2430   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:15,318-Speed 1332.74 samples/sec   Loss 0.0120   LearningRate 0.003476   Epoch: 13   Global Step: 2440   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:15,942-Speed 2052.88 samples/sec   Loss 0.0011   LearningRate 0.003449   Epoch: 13   Global Step: 2450   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:16,566-Speed 2052.63 samples/sec   Loss 0.0002   LearningRate 0.003422   Epoch: 13   Global Step: 2460   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:17,195-Speed 2037.39 samples/sec   Loss 0.0003   LearningRate 0.003396   Epoch: 13   Global Step: 2470   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:17,846-Speed 1965.99 samples/sec   Loss 0.0003   LearningRate 0.003369   Epoch: 13   Global Step: 2480   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:18,510-Speed 1931.55 samples/sec   Loss 0.0003   LearningRate 0.003342   Epoch: 13   Global Step: 2490   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:19,142-Speed 2026.65 samples/sec   Loss 0.0003   LearningRate 0.003316   Epoch: 13   Global Step: 2500   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:19,814-Speed 1904.59 samples/sec   Loss 0.0002   LearningRate 0.003289   Epoch: 13   Global Step: 2510   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:20,487-Speed 1903.87 samples/sec   Loss 0.0003   LearningRate 0.003262   Epoch: 13   Global Step: 2520   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:21,140-Speed 1960.34 samples/sec   Loss 0.0003   LearningRate 0.003235   Epoch: 13   Global Step: 2530   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:14:21,779-Speed 2007.58 samples/sec   Loss 0.0002   LearningRate 0.003209   Epoch: 13   Global Step: 2540   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:22,422-Speed 1992.09 samples/sec   Loss 0.0002   LearningRate 0.003182   Epoch: 13   Global Step: 2550   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:23,106-Speed 1872.43 samples/sec   Loss 0.0003   LearningRate 0.003155   Epoch: 13   Global Step: 2560   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:23,772-Speed 1922.18 samples/sec   Loss 0.0002   LearningRate 0.003128   Epoch: 13   Global Step: 2570   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:24,424-Speed 1964.66 samples/sec   Loss 0.0003   LearningRate 0.003102   Epoch: 13   Global Step: 2580   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:25,050-Speed 2047.15 samples/sec   Loss 0.0003   LearningRate 0.003075   Epoch: 13   Global Step: 2590   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:25,677-Speed 2043.72 samples/sec   Loss 0.0002   LearningRate 0.003048   Epoch: 13   Global Step: 2600   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:26,310-Speed 2024.50 samples/sec   Loss 0.0003   LearningRate 0.003021   Epoch: 13   Global Step: 2610   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:27,344-Speed 1238.94 samples/sec   Loss 0.0004   LearningRate 0.002995   Epoch: 14   Global Step: 2620   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:27,998-Speed 1957.74 samples/sec   Loss 0.0003   LearningRate 0.002968   Epoch: 14   Global Step: 2630   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:28,620-Speed 2058.17 samples/sec   Loss 0.0003   LearningRate 0.002941   Epoch: 14   Global Step: 2640   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:29,262-Speed 1995.39 samples/sec   Loss 0.0003   LearningRate 0.002914   Epoch: 14   Global Step: 2650   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:29,932-Speed 1912.30 samples/sec   Loss 0.0002   LearningRate 0.002888   Epoch: 14   Global Step: 2660   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:30,588-Speed 1953.13 samples/sec   Loss 0.0003   LearningRate 0.002861   Epoch: 14   Global Step: 2670   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:31,226-Speed 2006.85 samples/sec   Loss 0.0002   LearningRate 0.002834   Epoch: 14   Global Step: 2680   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:31,865-Speed 2004.05 samples/sec   Loss 0.0020   LearningRate 0.002807   Epoch: 14   Global Step: 2690   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:32,514-Speed 1973.14 samples/sec   Loss 0.0003   LearningRate 0.002781   Epoch: 14   Global Step: 2700   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:33,191-Speed 1892.16 samples/sec   Loss 0.0002   LearningRate 0.002754   Epoch: 14   Global Step: 2710   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:33,840-Speed 1974.47 samples/sec   Loss 0.0003   LearningRate 0.002727   Epoch: 14   Global Step: 2720   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:34,468-Speed 2042.04 samples/sec   Loss 0.0002   LearningRate 0.002701   Epoch: 14   Global Step: 2730   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:35,089-Speed 2060.86 samples/sec   Loss 0.0002   LearningRate 0.002674   Epoch: 14   Global Step: 2740   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:35,715-Speed 2046.41 samples/sec   Loss 0.0002   LearningRate 0.002647   Epoch: 14   Global Step: 2750   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:36,395-Speed 1883.62 samples/sec   Loss 0.0003   LearningRate 0.002620   Epoch: 14   Global Step: 2760   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:37,047-Speed 1966.59 samples/sec   Loss 0.0002   LearningRate 0.002594   Epoch: 14   Global Step: 2770   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:37,670-Speed 2053.62 samples/sec   Loss 0.0002   LearningRate 0.002567   Epoch: 14   Global Step: 2780   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:14:38,369-Speed 1833.38 samples/sec   Loss 0.0002   LearningRate 0.002540   Epoch: 14   Global Step: 2790   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:39,030-Speed 1936.72 samples/sec   Loss 0.0002   LearningRate 0.002513   Epoch: 14   Global Step: 2800   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:40,018-Speed 1296.49 samples/sec   Loss 0.0003   LearningRate 0.002487   Epoch: 15   Global Step: 2810   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:40,646-Speed 2039.05 samples/sec   Loss 0.0002   LearningRate 0.002460   Epoch: 15   Global Step: 2820   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:41,269-Speed 2057.38 samples/sec   Loss 0.0002   LearningRate 0.002433   Epoch: 15   Global Step: 2830   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:41,923-Speed 1959.58 samples/sec   Loss 0.0002   LearningRate 0.002406   Epoch: 15   Global Step: 2840   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:42,602-Speed 1885.06 samples/sec   Loss 0.0002   LearningRate 0.002380   Epoch: 15   Global Step: 2850   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:43,244-Speed 1996.37 samples/sec   Loss 0.0003   LearningRate 0.002353   Epoch: 15   Global Step: 2860   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:43,898-Speed 1959.70 samples/sec   Loss 0.0002   LearningRate 0.002326   Epoch: 15   Global Step: 2870   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:44,541-Speed 1991.58 samples/sec   Loss 0.0003   LearningRate 0.002299   Epoch: 15   Global Step: 2880   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:45,180-Speed 2003.02 samples/sec   Loss 0.0003   LearningRate 0.002273   Epoch: 15   Global Step: 2890   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:14:45,843-Speed 1933.10 samples/sec   Loss 0.0002   LearningRate 0.002246   Epoch: 15   Global Step: 2900   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:14:46,501-Speed 1944.98 samples/sec   Loss 0.0003   LearningRate 0.002219   Epoch: 15   Global Step: 2910   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:14:47,145-Speed 1989.25 samples/sec   Loss 0.0019   LearningRate 0.002193   Epoch: 15   Global Step: 2920   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:47,797-Speed 1965.57 samples/sec   Loss 0.0003   LearningRate 0.002166   Epoch: 15   Global Step: 2930   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:48,422-Speed 2048.91 samples/sec   Loss 0.0003   LearningRate 0.002139   Epoch: 15   Global Step: 2940   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:49,042-Speed 2065.81 samples/sec   Loss 0.0003   LearningRate 0.002112   Epoch: 15   Global Step: 2950   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:49,665-Speed 2056.60 samples/sec   Loss 0.0002   LearningRate 0.002086   Epoch: 15   Global Step: 2960   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:50,285-Speed 2065.24 samples/sec   Loss 0.0002   LearningRate 0.002059   Epoch: 15   Global Step: 2970   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:50,910-Speed 2051.19 samples/sec   Loss 0.0003   LearningRate 0.002032   Epoch: 15   Global Step: 2980   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:51,541-Speed 2030.02 samples/sec   Loss 0.0002   LearningRate 0.002005   Epoch: 15   Global Step: 2990   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:52,519-Speed 1310.07 samples/sec   Loss 0.0003   LearningRate 0.001979   Epoch: 16   Global Step: 3000   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:53,137-Speed 2072.71 samples/sec   Loss 0.0002   LearningRate 0.001952   Epoch: 16   Global Step: 3010   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:14:53,752-Speed 2080.73 samples/sec   Loss 0.0002   LearningRate 0.001925   Epoch: 16   Global Step: 3020   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:14:54,371-Speed 2069.25 samples/sec   Loss 0.0002   LearningRate 0.001898   Epoch: 16   Global Step: 3030   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:14:54,993-Speed 2059.38 samples/sec   Loss 0.0002   LearningRate 0.001872   Epoch: 16   Global Step: 3040   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:14:55,611-Speed 2072.12 samples/sec   Loss 0.0002   LearningRate 0.001845   Epoch: 16   Global Step: 3050   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:14:56,230-Speed 2069.85 samples/sec   Loss 0.0003   LearningRate 0.001818   Epoch: 16   Global Step: 3060   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:14:56,859-Speed 2036.20 samples/sec   Loss 0.0002   LearningRate 0.001791   Epoch: 16   Global Step: 3070   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:14:57,481-Speed 2060.90 samples/sec   Loss 0.0003   LearningRate 0.001765   Epoch: 16   Global Step: 3080   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:14:58,103-Speed 2059.97 samples/sec   Loss 0.0002   LearningRate 0.001738   Epoch: 16   Global Step: 3090   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:14:58,722-Speed 2069.44 samples/sec   Loss 0.0002   LearningRate 0.001711   Epoch: 16   Global Step: 3100   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:14:59,343-Speed 2059.49 samples/sec   Loss 0.0002   LearningRate 0.001684   Epoch: 16   Global Step: 3110   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:14:59,970-Speed 2044.32 samples/sec   Loss 0.0003   LearningRate 0.001658   Epoch: 16   Global Step: 3120   Fp16 Grad Scale: 33554432   Required: 0 hours
+Training: 2026-04-11 23:15:00,603-Speed 2023.67 samples/sec   Loss 0.0002   LearningRate 0.001631   Epoch: 16   Global Step: 3130   Fp16 Grad Scale: 33554432   Required: 0 hours
+Training: 2026-04-11 23:15:01,235-Speed 2030.00 samples/sec   Loss 0.0003   LearningRate 0.001604   Epoch: 16   Global Step: 3140   Fp16 Grad Scale: 33554432   Required: 0 hours
+Training: 2026-04-11 23:15:01,862-Speed 2044.36 samples/sec   Loss 0.0002   LearningRate 0.001578   Epoch: 16   Global Step: 3150   Fp16 Grad Scale: 33554432   Required: 0 hours
+Training: 2026-04-11 23:15:02,488-Speed 2045.54 samples/sec   Loss 0.0122   LearningRate 0.001551   Epoch: 16   Global Step: 3160   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:15:03,113-Speed 2047.14 samples/sec   Loss 0.0017   LearningRate 0.001524   Epoch: 16   Global Step: 3170   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:04,050-Speed 1368.09 samples/sec   Loss 0.0002   LearningRate 0.001497   Epoch: 17   Global Step: 3180   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:04,748-Speed 1835.27 samples/sec   Loss 0.0002   LearningRate 0.001471   Epoch: 17   Global Step: 3190   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:05,364-Speed 2076.29 samples/sec   Loss 0.0002   LearningRate 0.001444   Epoch: 17   Global Step: 3200   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:05,984-Speed 2068.24 samples/sec   Loss 0.0002   LearningRate 0.001417   Epoch: 17   Global Step: 3210   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:06,604-Speed 2066.32 samples/sec   Loss 0.0002   LearningRate 0.001390   Epoch: 17   Global Step: 3220   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:07,219-Speed 2080.25 samples/sec   Loss 0.0002   LearningRate 0.001364   Epoch: 17   Global Step: 3230   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:07,835-Speed 2081.24 samples/sec   Loss 0.0003   LearningRate 0.001337   Epoch: 17   Global Step: 3240   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:08,453-Speed 2071.29 samples/sec   Loss 0.0002   LearningRate 0.001310   Epoch: 17   Global Step: 3250   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:09,070-Speed 2077.36 samples/sec   Loss 0.0002   LearningRate 0.001283   Epoch: 17   Global Step: 3260   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:09,686-Speed 2080.80 samples/sec   Loss 0.0002   LearningRate 0.001257   Epoch: 17   Global Step: 3270   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:15:10,300-Speed 2085.74 samples/sec   Loss 0.0002   LearningRate 0.001230   Epoch: 17   Global Step: 3280   Fp16 Grad Scale: 16777216   Required: 0 hours
+Training: 2026-04-11 23:15:10,913-Speed 2089.15 samples/sec   Loss 0.0023   LearningRate 0.001203   Epoch: 17   Global Step: 3290   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:11,527-Speed 2086.67 samples/sec   Loss 0.0002   LearningRate 0.001176   Epoch: 17   Global Step: 3300   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:12,140-Speed 2086.57 samples/sec   Loss 0.0002   LearningRate 0.001150   Epoch: 17   Global Step: 3310   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:12,754-Speed 2088.00 samples/sec   Loss 0.0002   LearningRate 0.001123   Epoch: 17   Global Step: 3320   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:13,369-Speed 2082.55 samples/sec   Loss 0.0003   LearningRate 0.001096   Epoch: 17   Global Step: 3330   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:13,983-Speed 2085.42 samples/sec   Loss 0.0003   LearningRate 0.001070   Epoch: 17   Global Step: 3340   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:14,598-Speed 2081.41 samples/sec   Loss 0.0002   LearningRate 0.001043   Epoch: 17   Global Step: 3350   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:15,215-Speed 2076.63 samples/sec   Loss 0.0002   LearningRate 0.001016   Epoch: 17   Global Step: 3360   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:16,183-Speed 1323.58 samples/sec   Loss 0.0003   LearningRate 0.000989   Epoch: 18   Global Step: 3370   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:16,803-Speed 2067.47 samples/sec   Loss 0.0002   LearningRate 0.000963   Epoch: 18   Global Step: 3380   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:17,421-Speed 2070.69 samples/sec   Loss 0.0116   LearningRate 0.000936   Epoch: 18   Global Step: 3390   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:18,046-Speed 2051.45 samples/sec   Loss 0.0002   LearningRate 0.000909   Epoch: 18   Global Step: 3400   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:18,665-Speed 2067.28 samples/sec   Loss 0.0002   LearningRate 0.000882   Epoch: 18   Global Step: 3410   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:19,284-Speed 2069.05 samples/sec   Loss 0.0003   LearningRate 0.000856   Epoch: 18   Global Step: 3420   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:19,909-Speed 2051.37 samples/sec   Loss 0.0002   LearningRate 0.000829   Epoch: 18   Global Step: 3430   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:20,529-Speed 2066.02 samples/sec   Loss 0.0002   LearningRate 0.000802   Epoch: 18   Global Step: 3440   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:21,154-Speed 2048.17 samples/sec   Loss 0.0002   LearningRate 0.000775   Epoch: 18   Global Step: 3450   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:21,781-Speed 2043.32 samples/sec   Loss 0.0002   LearningRate 0.000749   Epoch: 18   Global Step: 3460   Fp16 Grad Scale: 8388608   Required: 0 hours
+Training: 2026-04-11 23:15:22,409-Speed 2039.13 samples/sec   Loss 0.0021   LearningRate 0.000722   Epoch: 18   Global Step: 3470   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:23,039-Speed 2035.09 samples/sec   Loss 0.0002   LearningRate 0.000695   Epoch: 18   Global Step: 3480   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:23,668-Speed 2035.79 samples/sec   Loss 0.0002   LearningRate 0.000668   Epoch: 18   Global Step: 3490   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:24,297-Speed 2036.66 samples/sec   Loss 0.0002   LearningRate 0.000642   Epoch: 18   Global Step: 3500   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:24,927-Speed 2033.48 samples/sec   Loss 0.0002   LearningRate 0.000615   Epoch: 18   Global Step: 3510   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:25,555-Speed 2037.77 samples/sec   Loss 0.0002   LearningRate 0.000588   Epoch: 18   Global Step: 3520   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:26,190-Speed 2019.05 samples/sec   Loss 0.0002   LearningRate 0.000561   Epoch: 18   Global Step: 3530   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:26,820-Speed 2033.68 samples/sec   Loss 0.0024   LearningRate 0.000535   Epoch: 18   Global Step: 3540   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:15:27,447-Speed 2043.69 samples/sec   Loss 0.0003   LearningRate 0.000508   Epoch: 18   Global Step: 3550   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:15:28,455-Speed 1270.59 samples/sec   Loss 0.0003   LearningRate 0.000481   Epoch: 19   Global Step: 3560   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:15:29,083-Speed 2041.17 samples/sec   Loss 0.0003   LearningRate 0.000455   Epoch: 19   Global Step: 3570   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:15:29,707-Speed 2052.32 samples/sec   Loss 0.0002   LearningRate 0.000428   Epoch: 19   Global Step: 3580   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:15:30,335-Speed 2042.00 samples/sec   Loss 0.0002   LearningRate 0.000401   Epoch: 19   Global Step: 3590   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:15:30,961-Speed 2045.64 samples/sec   Loss 0.0002   LearningRate 0.000374   Epoch: 19   Global Step: 3600   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:15:31,586-Speed 2049.05 samples/sec   Loss 0.0002   LearningRate 0.000348   Epoch: 19   Global Step: 3610   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:15:32,212-Speed 2046.09 samples/sec   Loss 0.0002   LearningRate 0.000321   Epoch: 19   Global Step: 3620   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:15:32,840-Speed 2042.27 samples/sec   Loss 0.0002   LearningRate 0.000294   Epoch: 19   Global Step: 3630   Fp16 Grad Scale: 2097152   Required: 0 hours
+Training: 2026-04-11 23:15:33,469-Speed 2034.43 samples/sec   Loss 0.0002   LearningRate 0.000267   Epoch: 19   Global Step: 3640   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:34,098-Speed 2036.27 samples/sec   Loss 0.0003   LearningRate 0.000241   Epoch: 19   Global Step: 3650   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:34,728-Speed 2033.85 samples/sec   Loss 0.0002   LearningRate 0.000214   Epoch: 19   Global Step: 3660   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:35,359-Speed 2031.79 samples/sec   Loss 0.0002   LearningRate 0.000187   Epoch: 19   Global Step: 3670   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:35,984-Speed 2048.86 samples/sec   Loss 0.0002   LearningRate 0.000160   Epoch: 19   Global Step: 3680   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:36,609-Speed 2050.00 samples/sec   Loss 0.0002   LearningRate 0.000134   Epoch: 19   Global Step: 3690   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:37,242-Speed 2023.26 samples/sec   Loss 0.0002   LearningRate 0.000107   Epoch: 19   Global Step: 3700   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:37,864-Speed 2059.78 samples/sec   Loss 0.0002   LearningRate 0.000080   Epoch: 19   Global Step: 3710   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:38,485-Speed 2063.34 samples/sec   Loss 0.0002   LearningRate 0.000053   Epoch: 19   Global Step: 3720   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:39,106-Speed 2063.05 samples/sec   Loss 0.0002   LearningRate 0.000027   Epoch: 19   Global Step: 3730   Fp16 Grad Scale: 4194304   Required: 0 hours
+Training: 2026-04-11 23:15:39,732-Speed 2075.61 samples/sec   Loss 0.0002   LearningRate 0.000000   Epoch: 19   Global Step: 3740   Fp16 Grad Scale: 8388608   Required: -0 hours
+Dataset:  casia-v1
+Pairs: 113035 (genuine=13035, impostor=100000)
+TAR @ FAR=1.00e-01: 73.37936%  (std=0.00000)
+Accuracy: 94.69456% (std=0.00000%)
+
+Dataset:  iitd
+Pairs: 106106 (genuine=6106, impostor=100000)
+TAR @ FAR=1.00e-01: 70.84835%  (std=0.00000)
+Accuracy: 96.80414% (std=0.00000%)
+
+Dataset:  polyu
+Pairs: 173340 (genuine=73340, impostor=100000)
+TAR @ FAR=1.00e-01: 70.89037%  (std=0.00000)
+Accuracy: 82.12934% (std=0.00000%)
+
+Dataset:  tonji
+Pairs: 214000 (genuine=114000, impostor=100000)
+TAR @ FAR=1.00e-01: 100.00000%  (std=0.00000)
+Accuracy: 99.99720% (std=0.00000%)
+
+Dataset:  xjtu-up
+Pairs: 408260 (genuine=308260, impostor=100000)
+TAR @ FAR=1.00e-01: 37.63025%  (std=0.00000)
+Accuracy: 75.50581% (std=0.00000%)
+
+---------------------------
+Job finished at: Sat Apr 11 23:30:50 IST 2026
