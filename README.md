@@ -1,29 +1,27 @@
 ## Adapting Generative and Foundation Models for Palmprint Recognition
 
+<!--
 ### Declaration: Late Days
 
 We have availed 1 late day for this submission.
 
 ---
 
-### Summary (Please Read)
+### Summary
 Our GitHub submission adheres to the submission instructions, and it includes the following: 
 - [Honor Code](#honor-code) in ```readme.txt``` file.
 - [Instructions](#instructions) in this ```README.md``` on how to run the code.
 - Video presentation demo of the code: ```video_demo.mkv``` or on this [link](https://drive.google.com/drive/folders/1imFd6svjV7Ouux_j2uleY-fmcmnvnZ1O?usp=sharing) for complete demo.
 - Code (with comments) that we have written/modified in the repository. For clarity, this ```README.md``` file lists the [locations](#annotated-code-and-file-locations) of all such files containing our code, along with [annotations](#annotated-code-and-file-locations).
 - ```./convincingDirectory/```
-<!-- - ```ReflectionEssay.pdf``` -->
 - ```ProjectReport.pdf```
-
----
 
 ### Honor Code
 
 Please check ```readme.txt```
 
 ---
-
+-->
 ### Instructions
 
 Please change directory to ```code``` first before reading the instructions below.
